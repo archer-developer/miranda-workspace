@@ -5,6 +5,7 @@ toolchain go1.27.5
 use (
 	./miranda
 	./miranda-auth
+	./miranda-baby-terminal
 	./miranda-code-execution-sandbox
 	./miranda-diary
 	./miranda-llm

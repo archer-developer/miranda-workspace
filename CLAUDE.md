@@ -40,7 +40,7 @@ here. Qwen Code reads this file via `context.fileName` in
 | `miranda-code-execution-sandbox` | MCP server running untrusted bash/python in hardened Docker containers (the family's only Docker exception) |
 | `miranda-tts` | TTS: Wyoming TCP :10400 for HA + MCP HTTP :8794 (`speak`/`stop`) for miranda |
 | `miranda-stt` | Wyoming TCP :10300 STT for HA; streams PCM to Gemini Live |
-| `miranda-baby-terminal` | Docs-only so far (PRD/plans): planned Go BFF + PWA child terminal; talks to miranda-auth and medical-card |
+| `miranda-baby-terminal` | Child terminal: Go BFF + installable PWA (in development); verify-only miranda-auth client, MCP client of medical-card; no LLM, no storage |
 | `miranda-wakeword` | **Python** training pipeline for the Russian wake word "Миранда" (ESP32/ESPHome); not Go |
 | `miranda-service-skeleton` | Template for new MCP services; its CLAUDE.md documents the family conventions in depth |
 
