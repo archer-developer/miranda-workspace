@@ -2,7 +2,7 @@
 # Service repos are independent clones (repos.txt); this repo tracks only the
 # control plane: standards, version policy, shared configs, go.work.
 
-REPOS := awk '$$1!~/^#/ && NF{print $$1}' repos.txt
+REPOS := awk '$$1!~/^\#/ && NF{print $$1}' repos.txt
 
 .PHONY: help clone-all pull-all status-all sync audit check-all bump bump-go
 
