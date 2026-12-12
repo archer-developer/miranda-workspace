@@ -2,10 +2,10 @@
 
 This directory is the **workspace / control plane** of the Miranda personal
 assistant: 12 sibling repos, one system. This git repo tracks only umbrella
-files (standards, version policy, shared configs, `go.work`); every
-`miranda-*/` directory is an independent clone, gitignored here. Qwen Code
-reads this file via `context.fileName` in `.qwen/settings.json`; Claude Code
-reads it natively.
+files (standards, version policy, shared configs, the shared `design-system/`,
+`go.work`); every `miranda-*/` directory is an independent clone, gitignored
+here. Qwen Code reads this file via `context.fileName` in
+`.qwen/settings.json`; Claude Code reads it natively.
 
 ## Context discipline (hard rules)
 
@@ -20,6 +20,12 @@ reads it natively.
 - `STANDARDS.md` is binding for every service (canonical copy here, synced
   copies in the repos). `miranda-service-skeleton` is the executable
   template for new services.
+- `design-system/` is the canonical design language for every Miranda UI
+  (tokens, components, copy rules). Changes land here first; services
+  consume it, never fork it.
+- Documentation conventions (ADR format, executed-plan archives) are in
+  `STANDARDS.md`; each service keeps its own `docs/adr/` and
+  `docs/plans/archive/`.
 
 ## Repo index
 
