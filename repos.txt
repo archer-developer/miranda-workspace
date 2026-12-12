@@ -1,0 +1,14 @@
+# Miranda family manifest: <directory> <origin-url>
+# Used by make clone-all / pull-all / status-all and the scripts in scripts/.
+miranda git@github.com:archer-developer/miranda.git
+miranda-auth git@github.com:archer-developer/miranda-auth.git
+miranda-baby-terminal git@github.com:archer-developer/miranda-baby-terminal.git
+miranda-code-execution-sandbox git@github.com:archer-developer/miranda-code-execution-sandbox.git
+miranda-diary git@github.com:archer-developer/miranda-diary.git
+miranda-llm git@github.com:archer-developer/miranda-llm.git
+miranda-medical-card git@github.com:archer-developer/miranda-medical-card.git
+miranda-service-skeleton git@github.com:archer-developer/miranda-service-skeleton.git
+miranda-stt git@github.com:archer-developer/miranda-stt.git
+miranda-tts git@github.com:archer-developer/miranda-tts.git
+miranda-wakeword git@github.com:archer-developer/miranda-wakeword.git
+miranda-yazio git@github.com:archer-developer/miranda-yazio.git

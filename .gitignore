@@ -1,0 +1,9 @@
+# Service repos are independent clones, never part of this repo.
+/miranda/
+miranda-*/
+.DS_Store
+.idea/
+
+# Local Qwen Code state; only the shared settings are tracked.
+.qwen/*
+!.qwen/settings.json

@@ -1,0 +1,19 @@
+# Miranda family version policy — canonical source (see STANDARDS.md).
+# Format: <module> <version>. Special keys: go, toolchain.
+# Change a line here, then run: make bump DEP=<module> VER=<version>
+# (or make bump-go GO=<directive> TOOLCHAIN=<toolchain> for the Go keys).
+go 1.26.0
+toolchain go1.27.5
+github.com/modelcontextprotocol/go-sdk v1.6.1
+github.com/stretchr/testify v1.12.1
+modernc.org/sqlite v1.56.0
+github.com/coder/websocket v1.8.15
+google.golang.org/genai v1.65.0
+github.com/anthropics/anthropic-sdk-go v1.59.0
+github.com/openai/openai-go/v2 v2.7.1
+golang.org/x/crypto v0.60.0
+gopkg.in/yaml.v3 v3.0.1
+github.com/google/uuid v1.6.0
+gopkg.in/natefinch/lumberjack.v2 v2.2.1
+github.com/google/jsonschema-go v0.4.3
+github.com/archer-developer/miranda-llm v0.1.1

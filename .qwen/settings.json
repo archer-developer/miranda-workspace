@@ -1,0 +1,45 @@
+{
+  "context": {
+    "fileName": "CLAUDE.md"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(go build *)",
+      "Bash(go test *)",
+      "Bash(go vet *)",
+      "Bash(go list *)",
+      "Bash(go mod *)",
+      "Bash(go work *)",
+      "Bash(gofmt *)",
+      "Bash(goimports *)",
+      "Bash(golangci-lint *)",
+      "Bash(make audit*)",
+      "Bash(make sync*)",
+      "Bash(make check*)",
+      "Bash(make test*)",
+      "Bash(make build*)",
+      "Bash(make fmt*)",
+      "Bash(make lint*)",
+      "Bash(make tools*)",
+      "Bash(make bump*)",
+      "Bash(make clone-all*)",
+      "Bash(make pull-all*)",
+      "Bash(make status-all*)",
+      "Bash(git status*)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git show*)",
+      "Bash(git branch*)",
+      "Bash(./scripts/audit.sh*)",
+      "Bash(./scripts/sync.sh*)",
+      "Bash(./scripts/bump.sh*)",
+      "Bash(./scripts/bump-go.sh*)",
+      "Bash(./scripts/clone-all.sh*)"
+    ],
+    "ask": [
+      "Bash(make deploy*)",
+      "Bash(./scripts/deploy.sh*)",
+      "Bash(git push*)"
+    ]
+  }
+}
