@@ -4,7 +4,7 @@
 # keep their own .golangci.yml and only receive STANDARDS.md.
 set -eu
 cd "$(dirname "$0")/.."
-lint_exceptions="miranda miranda-auth miranda-llm"
+lint_exceptions="miranda miranda-llm"
 while read -r name _url; do
 	case "$name" in ''|'#'*) continue ;; esac
 	if [ ! -f "$name/go.mod" ]; then

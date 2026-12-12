@@ -9,7 +9,7 @@ drift=0
 policy_go=$(awk '$1=="go"{print $2}' versions.txt)
 policy_toolchain=$(awk '$1=="toolchain"{print $2}' versions.txt)
 # Documented lint-config deviations — see STANDARDS.md, Exceptions.
-lint_exceptions="miranda miranda-auth miranda-llm"
+lint_exceptions="miranda miranda-llm"
 
 while read -r name _url; do
 	case "$name" in ''|'#'*) continue ;; esac
