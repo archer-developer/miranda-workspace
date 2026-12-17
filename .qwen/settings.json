@@ -41,5 +41,6 @@
       "Bash(./scripts/deploy.sh*)",
       "Bash(git push*)"
     ]
-  }
+  },
+  "$version": 4
 }
