@@ -1,7 +1,7 @@
 # Miranda workspace — routing rules for AI agents
 
 This directory is the **workspace / control plane** of the Miranda personal
-assistant: 12 sibling repos, one system. This git repo tracks only umbrella
+assistant: 13 sibling repos, one system. This git repo tracks only umbrella
 files (standards, version policy, shared configs, the shared `design-system/`,
 `go.work`); every `miranda-*/` directory is an independent clone, gitignored
 here. Qwen Code reads this file via `context.fileName` in
@@ -36,6 +36,7 @@ here. Qwen Code reads this file via `context.fileName` in
 | `miranda-llm` | Shared Go **library**: LLM providers, router/fallback, key rotation, traces, embeddings; consumed as a versioned module |
 | `miranda-diary` | Diary/notes MCP server; SQLite + Gemini embeddings; per-user encryption, TLS by default |
 | `miranda-medical-card` | Medical-record MCP server; `medical.ask` agent loop, document OCR/extraction pipeline |
+| `miranda-medical-profile` | Personal medical-profile PWA (profile + documents): Go BFF, verify-only miranda-auth client, MCP client of medical-card (`profile`/`list_documents`/`download_file`); sibling of baby-terminal for the user's own card; no LLM, no storage |
 | `miranda-yazio` | YAZIO food-diary MCP server (unofficial REST API); closed multi-tenant |
 | `miranda-code-execution-sandbox` | MCP server running untrusted bash/python in hardened Docker containers (the family's only Docker exception) |
 | `miranda-tts` | TTS: Wyoming TCP :10400 for HA + MCP HTTP :8794 (`speak`/`stop`) for miranda |

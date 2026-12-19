@@ -10,6 +10,7 @@ use (
 	./miranda-diary
 	./miranda-llm
 	./miranda-medical-card
+	./miranda-medical-profile
 	./miranda-service-skeleton
 	./miranda-stt
 	./miranda-tts

@@ -7,6 +7,7 @@ miranda-code-execution-sandbox git@github.com:archer-developer/miranda-code-exec
 miranda-diary git@github.com:archer-developer/miranda-diary.git
 miranda-llm git@github.com:archer-developer/miranda-llm.git
 miranda-medical-card git@github.com:archer-developer/miranda-medical-card.git
+miranda-medical-profile git@github.com:archer-developer/miranda-medical-profile.git
 miranda-service-skeleton git@github.com:archer-developer/miranda-service-skeleton.git
 miranda-stt git@github.com:archer-developer/miranda-stt.git
 miranda-tts git@github.com:archer-developer/miranda-tts.git
